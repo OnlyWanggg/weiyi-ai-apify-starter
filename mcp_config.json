@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "weiyi-ai-data-stack": {
-      "url": "https://mcp.apify.com/?actors=weiyi-ai/docs-to-rag-chunks,weiyi-ai/geo-readiness-auditor,weiyi-ai/webpage-diff-monitor",
+      "url": "https://mcp.apify.com/?actors=weiyi-ai/docs-to-rag-chunks,weiyi-ai/geo-readiness-auditor,weiyi-ai/webpage-diff-monitor,weiyi-ai/openapi-to-mcp-and-rag,weiyi-ai/rss-feed-to-rag",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
