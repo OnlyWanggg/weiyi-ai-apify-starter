@@ -49,4 +49,14 @@ Explore daily auto-updated benchmarks and zero-login browser utilities powered b
 
 ---
 
+## Cloud REST APIs & Chrome Tools
+
+Beyond Apify Actors, check out our lightweight edge APIs and browser utilities:
+
+- **[ShopScope (Shopify Store, App & SKU Inspector)](https://shopscope-docs.weiyi-ai.workers.dev/)** — Zero-server Chrome MV3 extension detecting 30+ Shopify apps/pixels, live SKU pricing & CSV/Markdown exports ([Pro Lifetime Key](https://weiyii.gumroad.com/l/shopscope-pro)).
+- **[B2B Commerce, SEC Filings & Domain Intel API](https://rapidapi.com/WeiyiWang-Y-vm5jzIR/api/b2b-commerce-sec-filings-domain-intel-api)** — Single-call REST API on RapidAPI for Shopify store catalogs, SEC EDGAR XBRL financials & SPF/DMARC domain scoring.
+- **[AI Dev Utils API](https://rapidapi.com/WeiyiWang-Y-vm5jzIR/api/ai-dev-utils-api)** — Deterministic RAG markdown chunker, JSON Schema sanitizer & text diff endpoints on RapidAPI.
+
+---
+
 Built by **Weiyi Wang** · [Website](https://onlywanggg.github.io/zh/) · [Apify Store](https://apify.com/weiyi-ai) · [X (@weiyi_ai)](https://x.com/weiyi_ai)
