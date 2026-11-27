@@ -39,4 +39,14 @@ Copy [`mcp_config.json`](./mcp_config.json) into your MCP client config and set 
 
 ---
 
+## Live Benchmarks & Free Tools (AI Dev Radar)
+
+Explore daily auto-updated benchmarks and zero-login browser utilities powered by our open data pipelines at **[AI Dev Radar](https://onlywanggg.github.io/ai-dev-radar/)**:
+
+- **[GEO & `llms.txt` Readiness Index + Free Auditor](https://onlywanggg.github.io/ai-dev-radar/geo/)** — Live leaderboard across 60 developer domains, client-side HTML GEO checker & `llms.txt` / AI `robots.txt` generator.
+- **[MCP Server Directory & OpenAPI-to-MCP Converter](https://onlywanggg.github.io/ai-dev-radar/mcp/)** — Live searchable index of Official Registry & GitHub MCP servers + instant OpenAPI JSON → MCP/OpenAI/Claude converter.
+- **[Live LLM API Pricing & RAG Cost Calculator](https://onlywanggg.github.io/ai-dev-radar/llm-pricing/)** — Daily synced model catalog with interactive monthly API spend & RAG token-trimming savings estimator.
+
+---
+
 Built by **Weiyi Wang** · [Website](https://onlywanggg.github.io/zh/) · [Apify Store](https://apify.com/weiyi-ai) · [X (@weiyi_ai)](https://x.com/weiyi_ai)
